@@ -2,6 +2,8 @@
 
 Title: The Limits of Large Language Models, Part II: In-Context Learning
 
+https://www.linkedin.com/pulse/limits-large-language-models-part-ii-in-context-learning-greg-voronin
+
 TL;DR*: This article is part II of an exploration of  the challenges of Large Language Models (LLM) in terms of hallucination and model synchronicity. It introduces in-context learning as a solution and presents a project using the ChatGPT API and some Python programming to analyze and summarize biomedical literature from PubMed. The project successfully addresses hallucination and synchronicity issues, improving the reliability of LLM-generated outputs.
 
 Introduction:
@@ -92,10 +94,6 @@ Further Reading:
 
 * Without apology, I was assisted in drafting and revising this review using ChatGPT. The TL;DR was written entirely by ChatGPT after reading my final copy. I did not use ChatGPT to write any of the code, although this seems to be one of the most promising use cases for LLM to date!
 
-
-TL;DR 1: This article explores the challenges of Large Language Models (LLMs) in terms of hallucination and model synchronicity. It introduces in-context learning as a solution and presents a project using the ChatGPT API and some Python programming to analyze and summarize biomedical literature from PubMed. The project successfully addresses hallucination and synchronicity issues, improving the reliability of LLM-generated outputs.
-TL;DR 2: By leveraging in-context learning, this project demonstrates how ChatGPT can effectively analyze and summarize biomedical literature search results. The approach overcomes hallucination and synchronicity limitations of Large Language Models, providing accurate summaries and refined search terms based on user prompts.
-TL;DR 3: Using in-context learning, this project showcases the potential of ChatGPT to assist in biomedical literature searches. It addresses the problems of hallucination and model synchronicity in Large Language Models, resulting in improved accuracy and reliability of the generated responses. The project highlights the importance of prompt engineering and emphasizes the need for user-friendly interfaces in real-world applications.
 
 
 
