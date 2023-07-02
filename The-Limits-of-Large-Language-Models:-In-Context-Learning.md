@@ -1,6 +1,11 @@
 
 
-Title: The Limits of Large Language Models, Part II: In-Context Learning
+#  The Limits of Large Language Models, Part II: In-Context Learning
+
+
+![](https://github.com/lachendeKatze/LLM-Hallucination-Demo/blob/main/2023-06-22%20(14).png)
+
+
 
 https://www.linkedin.com/pulse/limits-large-language-models-part-ii-in-context-learning-greg-voronin
 
